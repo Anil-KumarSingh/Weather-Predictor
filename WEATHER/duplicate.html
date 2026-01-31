@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Application</title>
+    <link rel="stylesheet" href="duplicate.css">
+    <script src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="search">
+      <input type="text" placeholder="Enter your city" spellcheck="false" class="search-input">
+      <button class="search-button"><img src="search.png" alt="Search"></button>
+  </div>
+    <div class="main">
+    <img src="rain.png" class="weather-icon" alt="Weather Icon">
+    <h1 class="temp">22°C</h1>
+    <h2 class="city">New Delhi</h2>
+    </div>
+    <div class="current-info">
+      <div class="date-container">
+        <div class="time" id="time">
+          12:00<span id="am-pm">PM</span>
+        </div>
+        <div class="date" id="date">
+          Monday, 25 May
+        </div>
+
+        <div class="others" id="current-weather-items">
+          <div class="weather-items">
+            <div>Humidity</div>
+            <div>92.5%</div>
+          </div>
+          <div class="weather-items">
+            <div>Pressure</div>
+            <div>6.8</div>
+          </div>
+          <div class="weather-items">
+            <div>Wind Speed</div>
+            <div>121 Kph</div>
+          </div>
+        </div>
+      </div>
+    </div>
+   
+  </div>
+  <div class="future-forecast">
+    <div class="weather-forecast">
+      <div class="weather-forecast-item">
+        <div class="day">Monday</div>
+        <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="weather-icon" class="w-icon">
+        <div class="temp">Temp - 25.6&#176; C</div>
+      </div>    
+    <div class="weather-forecast">
+      <div class="weather-forecast-item">
+        <div class="day">Tuesday</div>
+        <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="weather-icon" class="w-icon">
+        <div class="temp">Temp - 25.6&#176; C</div>
+      </div>
+      <div class="weather-forecast-item">
+        <div class="day">Wednesday</div>
+        <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="weather-icon" class="w-icon">
+        <div class="temp">Temp - 25.6&#176; C</div>
+      </div>
+      <div class="weather-forecast-item">
+        <div class="day">Thursday</div>
+        <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="weather-icon" class="w-icon">
+        <div class="temp">Temp - 25.6&#176; C</div>
+      </div>
+      <div class="weather-forecast-item">
+        <div class="day">Friday</div>
+        <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="weather-icon" class="w-icon">
+        <div class="temp">Temp - 25.6&#176; C</div>
+      </div>
+      <div class="weather-forecast-item">
+        <div class="day">Saturday</div>
+        <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="weather-icon" class="w-icon">
+        <div class="temp">Temp - 25.6&#176; C</div>
+      </div>
+      <div class="weather-forecast-item">
+        <div class="day">Sunday</div>
+        <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="weather-icon" class="w-icon">
+        <div class="temp">Temp - 25.6&#176; C</div>
+      </div>
+    </div>
+  </div> 
+
+  <script src="duplicate.js"></script>
+</body>
+</html>
